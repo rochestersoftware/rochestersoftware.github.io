@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handle With Hills: Deluxe Delivery, a game by RochesterSoftware</title>
+<meta name="description" content="A physics driving game where the hills are only half the challenge. Deliver fragile cargo in one piece. Free on Google Play.">
+<meta property="og:title" content="Handle With Hills: Deluxe Delivery">
+<meta property="og:description" content="Fragile cargo. Bumpy roads. Zero refunds. Free on Google Play.">
+<meta property="og:image" content="https://rochestersoftware.github.io/img/cover.jpg">
+<link rel="icon" href="/img/icon.png">
+<style>
+  @font-face { font-family: "Game"; src: url("/game-font.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+  :root { --night: #1d1636; --panel: #2c2350; --cream: #fff6e3; --soft: #cfc3e6; --gold: #ffcf4a; --teal: #2fb8a6; --ink: #1d1636; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--night); color: var(--cream); font: 18px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+  h1, h2, .play, .brand { font-family: "Game", system-ui, sans-serif; line-height: 1.15; text-wrap: balance; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 18px 0; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .brand { font-size: 1.15rem; }
+  a { color: var(--gold); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 6px; }
+  .cover { display: block; width: 100%; height: auto; border-radius: 18px; }
+  .intro { display: grid; grid-template-columns: 1fr auto; gap: 24px 48px; align-items: center; padding: 36px 0 64px; }
+  h1 { font-size: clamp(1.9rem, 5vw, 2.9rem); margin: 0 0 10px; }
+  .intro p { margin: 0; color: var(--soft); max-width: 56ch; }
+  .play { display: inline-block; background: var(--teal); color: var(--ink); font-size: 1.25rem; text-decoration: none; padding: 16px 28px; border-radius: 14px; box-shadow: 0 5px 0 #17705f; white-space: nowrap; }
+  .play:hover { background: #45cdbb; }
+  .play:active { transform: translateY(3px); box-shadow: 0 2px 0 #17705f; }
+  h2 { font-size: 1.7rem; margin: 0 0 20px; }
+  .worlds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 0; padding: 0 0 72px; list-style: none; }
+  .worlds img { display: block; width: 100%; height: auto; border-radius: 14px; }
+  .worlds span { display: block; margin-top: 8px; color: var(--soft); }
+  footer { background: var(--panel); padding: 32px 0; color: var(--soft); font-size: 1rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+  @media (max-width: 720px) { .intro { grid-template-columns: 1fr; padding: 28px 0 48px; } .play { text-align: center; } .worlds { grid-template-columns: 1fr; padding-bottom: 48px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="brand">RochesterSoftware</span><a href="mailto:rochestersoftware314@gmail.com">Contact</a></div></header>
+<main class="wrap">
+  <img class="cover" src="/img/cover.jpg" width="1600" height="900" alt="Handle With Hills: Deluxe Delivery. A cat drives a teal pickup truck full of cargo over sunset hills.">
+  <section class="intro">
+    <div>
+      <h1>Fragile cargo. Bumpy roads. Zero refunds.</h1>
+      <p>Load your truck with fishbowls, cakes and eggs, then drive it over hills, ramps and jumps to the delivery zone. Gas too hard and your cargo flies. Land flat and you might keep it all in one piece.</p>
+    </div>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.rochestersoftware.handlewithhills">Get it on Google Play</a>
+  </section>
+  <section>
+    <h2>Four worlds to deliver through</h2>
+    <ul class="worlds">
+      <li><img src="/img/sunset.jpg" width="960" height="540" loading="lazy" alt="Truck driving through a town at sunset"><span>Cozy Sunset Town</span></li>
+      <li><img src="/img/night.jpg" width="960" height="540" loading="lazy" alt="Truck driving through suburbs at night"><span>Moonlit Suburbs</span></li>
+      <li><img src="/img/canyon.jpg" width="960" height="540" loading="lazy" alt="Truck driving through a desert canyon"><span>Dusty Canyon Pass</span></li>
+      <li><img src="/img/snow.jpg" width="960" height="540" loading="lazy" alt="Truck driving over snowy mountains"><span>Frosty Peaks</span></li>
+    </ul>
+  </section>
+</main>
+<footer><div class="wrap"><span>© 2026 RochesterSoftware</span><nav><a href="/handle-with-hills/privacy.html">Privacy policy</a><a href="mailto:rochestersoftware314@gmail.com">rochestersoftware314@gmail.com</a></nav></div></footer>
+</body>
+</html>
